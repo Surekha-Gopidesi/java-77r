@@ -21,10 +21,10 @@ public class Addition {
 			}
 		}
 		
-		System.out.println(Arrays.deepToString(c));
-//		for(int i=0;i<c.length;i++) {
-//			System.out.println(Arrays.toString(c[i]));
-//		}
+//		System.out.println(Arrays.deepToString(c));
+		for(int i=0;i<c.length;i++) {
+			System.out.println(Arrays.toString(c[i]));
+		}
 
 	}
 

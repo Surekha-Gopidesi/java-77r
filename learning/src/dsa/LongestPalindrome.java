@@ -1,10 +1,8 @@
 package dsa;
 
 public class LongestPalindrome {
-	
-
 	public static void main(String[] args) {
-		String s="surekha";
+		String s="abcbaeeeee";
 		String longest="";
 		for(int i=0;i<s.length()-1;i++) {
 			for(int j=i;j<s.length();j++) {
@@ -18,9 +16,8 @@ public class LongestPalindrome {
 				}
 			}
 		}
-		System.out.println(longest.length()>=1?longest:"not palindrome");
+		System.out.println(longest.length()>1?longest:"not palindrome");
 	}
-
 	private static boolean ispalindrome(String str) {
 //		StringBuilder sb=new StringBuilder(str);
 //		sb.reverse();
@@ -28,7 +25,6 @@ public class LongestPalindrome {
 //		return sc;
 		return str.equals(new StringBuilder(str).reverse().toString());
 	}
-
 	}
 
 

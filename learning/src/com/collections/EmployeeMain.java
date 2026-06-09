@@ -25,13 +25,13 @@ public class EmployeeMain {
 					       String name1=sc.next();
 					       
 					       System.out.println("Enter salary :");
-					       double sal=sc.nextDouble();
-//					       if(EmployeeManagement.id!=id1 && sal>0)
+					       double sal=sc.nextDouble();				 
 					       obj.add (new EmployeeManagement(id1,name1,sal));
 					      break;
 					      
 					      
 					case 2:System.out.println("all the Employees :");
+				
 					       for( EmployeeManagement e:obj) {
 					    	   System.out.println(e);
 					    	   
@@ -41,14 +41,13 @@ public class EmployeeMain {
 					case 3:System.out.println("Heighest salary is :");
 					 double max=0;
 					 for( EmployeeManagement e:obj) {
-//						 System.out.println(e);
+						
 						 if(e.salary>max) {
 							 max=e.salary;
 						 }   
 				       }
 					 System.out.println(max);
 					 break;
-					 
 					 
 					case 4:
 						System.out.println("Enter your increment percentage");
@@ -63,15 +62,8 @@ public class EmployeeMain {
 					case 5:
 						 System.out.println("Exit\n thank you...");
 						 flag=false;
-						 break;
-						 
+						 break;	 
 					}
-				
-				
-			}
-			
-		}
-		
-	}
+}}}
 
 
